@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "ordowski",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/ordowski",
-  "site_url": "https://papers.trureturing.org/ordowski/",
   "doi": "10.5281/zenodo.24415608",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/ordowski",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/ordowski/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "ordowski"
 }
